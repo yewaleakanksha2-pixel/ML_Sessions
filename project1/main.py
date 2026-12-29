@@ -7,8 +7,7 @@ from datetime import date
 st.set_page_config(
     page_title="Used Car Price Predictor",
     page_icon="🚗",
-    layout="centered"
-)
+    layout="centered")
 
 # -------------------- Styling --------------------
 st.markdown("""
